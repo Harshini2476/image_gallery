@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f9f5f0;
+  color: #3a3020;
+  min-height: 100vh;
+}
+
+/*=== HEADER ===*/
+.site-header {
+  background: linear-gradient(135deg, #2d4a2d 0%, #4a7a3a 50%, #6ba05a 100%);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1.5rem 2.5rem;
+}
+
+.site-title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.site-subtitle {
+  font-size: 1rem;
+  opacity: 0.85;
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/*=== GRID ===*/
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*=== CARD ===*/
+.card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.14);
+}
+
+.card-image-btn {
+  width: 100%;
+  border: none;
+  background: none;
+  cursor: pointer;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card-image-btn:hover .card-image {
+  transform: scale(1.07);
+}
+
+.card-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-title {
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  color: #2d4a2d;
+}
+
+.card-location {
+  font-size: 0.82rem;
+  color: #6b7c5a;
+  margin-bottom: 0.75rem;
+}
+
+.card-description {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.85rem 0;
+}
+
+.tag {
+  padding: 0.2rem 0.65rem;
+  border-radius: 99px;
+  background: #eef4e8;
+  color: #4a7a3a;
+  font-size: 0.75rem;
+  border: 1px solid #cde0c0;
+}
+
+.card-btn {
+  padding: 0.45rem 1.1rem;
+  background: #4a7a3a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card-btn:hover {
+  background: #2d4a2d;
+}
+
+/*=== MODAL ===*/
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.72);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-panel {
+  background: #fff;
+  border-radius: 20px;
+  max-width: 720px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.modal-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.modal-content {
+  padding: 1.5rem;
+}
+
+.modal-title {
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  color: #2d4a2d;
+}
+
+.modal-location {
+  color: #6b7c5a;
+  margin-bottom: 1rem;
+}
+
+.modal-tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/*=== REGION COLORS (FIXED) ===*/
+.region-europe {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.region-asia {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.region-north-america {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/*=== FOOTER ===*/
+.site-footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.85rem;
+  color: #8a7a6a;
+}
